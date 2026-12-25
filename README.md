@@ -21,4 +21,4 @@ Download the `.docx` file from this repository and open it in Microsoft Word or 
 
 ## Author
 
-[aditinagarwal01](https://github.com/aditinagarwal01)
+Aditi Nagarwal
